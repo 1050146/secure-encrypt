@@ -1,6 +1,6 @@
 {
-  "versionCode": 10626,
-  "versionName": "2.3.11",
-  "apkUrl": "https://gcore.jsdelivr.net/gh/1050146/secure-encrypt@main/secure-encrypt-2.3.11-10626.apk",
-  "notes": "设置里新增检查更新"
+  "versionCode": 10627,
+  "versionName": "2.3.12",
+  "apkUrl": "https://gcore.jsdelivr.net/gh/1050146/secure-encrypt@main/secure-encrypt-2.3.12-10627.apk",
+  "notes": "1. 未输密码点进入改为提示请输入密码；2. 检查更新最新版本的按钮改为我已确认"
 }
