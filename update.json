@@ -1,7 +1,7 @@
 {
-  "versionCode": 10627,
-  "versionName": "2.3.12",
-  "publishedAt": "2026.12.5 22:53",
-  "apkUrl": "https://gcore.jsdelivr.net/gh/1050146/secure-encrypt@main/secure-encrypt-2.3.12-10627.apk",
-  "notes": "更新发布时间：2026.12.5 22:53\n版本号：2.3.12\n更新内容：\n1. 未输入进入密码时提示「请输入密码」\n2. 检查更新「当前为最新版本」的按钮改为「我已确认」"
+  "versionCode": 10628,
+  "versionName": "2.3.13",
+  "publishedAt": "2026.12.5 23:38",
+  "apkUrl": "https://gcore.jsdelivr.net/gh/1050146/secure-encrypt@main/secure-encrypt-2.3.13-10628.apk",
+  "notes": "更新发布时间：2026.12.5 23:38\n版本号：2.3.13\n更新内容：\n1. 无法连接更新服务器时，用红色提示「无法连接到更新端口」"
 }
