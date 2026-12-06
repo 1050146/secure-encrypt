@@ -1,8 +1,8 @@
 {
-  "versionCode": 10645,
-  "versionName": "2.8.16",
-  "publishedAt": "2026.12.6 12:41",
-  "sha256": "3e19e0e11cce318794077f7ffd9fb343232e2dd7c6048fa784dfe76e1e65f994",
-  "apkUrl": "https://gcore.jsdelivr.net/gh/1050146/secure-encrypt@main/secure-encrypt-2.8.16-10645.apk",
-  "notes": "更新发布时间：2026.12.6 12:41\n版本号：2.8.16\n更新内容：\n1. 新增显示设置：深色/浅色/跟随系统，壁纸透明度可调\n2. 最近操作详情显示文件当前的加密/解密状态\n3. 新增安装包清理，安全页支持单独重置输入密码\n4. 修复返回键、检查更新等问题\n5. 下载更新时显示进度条和百分比\n6. 检查更新时显示当前检查进度"
+  "versionCode": 10646,
+  "versionName": "2.9.16",
+  "publishedAt": "2026.12.6 19:45",
+  "sha256": "eb7de79e69a456f25701159380125ff8c6498fcfca680c3cb822df3e1a3ff8db",
+  "apkUrl": "https://gcore.jsdelivr.net/gh/1050146/secure-encrypt@main/secure-encrypt-2.9.16-10646.apk",
+  "notes": "更新发布时间：2026.12.6 19:45\n版本号：2.9.16\n更新内容：\n1. 分享文件时可直接加密为 .dshvault\n2. 分享 .dshvault 文件可直接解密"
 }
