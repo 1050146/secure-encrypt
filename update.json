@@ -1,8 +1,8 @@
 {
-  "versionCode": 10646,
-  "versionName": "2.9.16",
-  "publishedAt": "2026.12.6 19:45",
-  "sha256": "eb7de79e69a456f25701159380125ff8c6498fcfca680c3cb822df3e1a3ff8db",
-  "apkUrl": "https://gcore.jsdelivr.net/gh/1050146/secure-encrypt@main/secure-encrypt-2.9.16-10646.apk",
-  "notes": "更新发布时间：2026.12.6 19:45\n版本号：2.9.16\n更新内容：\n1. 分享文件时可直接加密为 .dshvault\n2. 分享 .dshvault 文件可直接解密"
+  "versionCode": 10647,
+  "versionName": "2.9.16.1",
+  "publishedAt": "2026.12.6 19:49",
+  "sha256": "22dadff868974fda7c07d60fcf66086bc1c31e6e11d31a6e0fcfa60c5dc84046",
+  "apkUrl": "https://gcore.jsdelivr.net/gh/1050146/secure-encrypt@main/secure-encrypt-2.9.16.1-10647.apk",
+  "notes": "更新发布时间：2026.12.6 19:49\n版本号：2.9.16.1\n更新内容：\n1. 支持在「打开方式」里选择安全加密来加密文件\n2. .dshvault 文件也可直接打开解密"
 }
