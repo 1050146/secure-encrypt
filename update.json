@@ -1,8 +1,8 @@
 {
-  "versionCode": 10650,
-  "versionName": "3.0.16.1",
-  "publishedAt": "2026.12.6 22:39",
-  "sha256": "e2a7c429a554175560eee954a4facc92534b52178a41be5e7b775416ed00bf4a",
-  "apkUrl": "https://gcore.jsdelivr.net/gh/1050146/secure-encrypt@main/secure-encrypt-3.0.16.1-10650.apk",
-  "notes": "更新发布时间：2026.12.6 22:39\n版本号：3.0.16.1\n更新内容：\n1. 修复「这个文件去哪了」搜索时页面跳回顶部的问题"
+  "versionCode": 10658,
+  "versionName": "3.4.16.4",
+  "publishedAt": "2026.12.7 22:41",
+  "sha256": "b63daf9e566292d1ccc67edb97af26f85fa6fde5fa206f4de87722590f59ee1f",
+  "apkUrl": "https://gcore.jsdelivr.net/gh/1050146/secure-encrypt@main/secure-encrypt-3.4.16.4-10658.apk",
+  "notes": "更新发布时间：2026.12.7 22:41\n版本号：3.4.16.4\n更新内容：\n1. 搜索结果可直接点击打开，支持选择其他软件\n2. 首页返回防误触：第一次提示「再按一次退出」\n3. 设置新增 UI：字体可跟随系统或上传 TTF/OTF/TTC（上传前校验）\n4. 设置新增反馈：震动总开关、按钮/返回键震动、强度线性可调（上限 200）\n5. 加密时可自定义加密后的文件名，留空保持原名\n6. 反馈设置移入 UI，修复震动权限"
 }
