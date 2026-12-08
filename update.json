@@ -1,8 +1,8 @@
 {
-  "versionCode": 10658,
-  "versionName": "3.4.16.4",
-  "publishedAt": "2026.12.7 22:41",
-  "sha256": "b63daf9e566292d1ccc67edb97af26f85fa6fde5fa206f4de87722590f59ee1f",
-  "apkUrl": "https://gcore.jsdelivr.net/gh/1050146/secure-encrypt@main/secure-encrypt-3.4.16.4-10658.apk",
-  "notes": "更新发布时间：2026.12.7 22:41\n版本号：3.4.16.4\n更新内容：\n1. 搜索结果可直接点击打开，支持选择其他软件\n2. 首页返回防误触：第一次提示「再按一次退出」\n3. 设置新增 UI：字体可跟随系统或上传 TTF/OTF/TTC（上传前校验）\n4. 设置新增反馈：震动总开关、按钮/返回键震动、强度线性可调（上限 200）\n5. 加密时可自定义加密后的文件名，留空保持原名\n6. 反馈设置移入 UI，修复震动权限"
+  "versionCode": 10661,
+  "versionName": "3.4.16.7",
+  "publishedAt": "2026.12.8 18:16",
+  "sha256": "e14944571e4f1675392032ea64bf44e47c87d9b5fc4b30852a6fe507b1a4858d",
+  "apkUrl": "https://gcore.jsdelivr.net/gh/1050146/secure-encrypt@main/secure-encrypt-3.4.16.7-10661.apk",
+  "notes": "更新发布时间：2026.12.8 18:16\n版本号：3.4.16.7\n更新内容：\n1. 搜索结果可直接点击打开，支持选择其他软件\n2. 首页返回防误触：第一次提示「再按一次退出」\n3. 设置新增 UI：字体可跟随系统或上传 TTF/OTF/TTC（上传前校验）\n4. 设置新增反馈：震动总开关、按钮/返回键震动、强度线性可调（上限 200）\n5. 反馈设置移入 UI，修复震动权限\n6. 加密默认去掉原文件名的最后一个扩展名再加 .dshvault（如 文本a.zip → 文本a.dshvault）\n7. 加密完成后自动改名，并计入加密进度"
 }
