@@ -1,8 +1,8 @@
 {
-  "versionCode": 10680,
-  "versionName": "4.2.16",
-  "publishedAt": "2026.12.9 11:42",
-  "sha256": "b6959c423055263c9ab85512404bfcb5de091183c498c12d44610e44fbb2f792",
-  "apkUrl": "https://gcore.jsdelivr.net/gh/1050146/secure-encrypt@main/secure-encrypt-4.2.16-10680.apk",
-  "notes": "更新发布时间：2026.12.9 11:42\n版本号：4.2.16\n更新内容：\n1. 加密后缀改为 .AQJM，旧 .dshvault 不再支持\n2. 设置 → 安全 → 加密/解密算法：可切换 AES-256-GCM（.AQJM）/ NOZF 套件（.nzf）\n3. NOZF 容器使用 Argon2id + AES-256-GCM + HMAC-SHA256，解密自动识别两种格式\n4. 自定义液态玻璃背景透明度固定 70%，移除背景透明度选项"
+  "versionCode": 10693,
+  "versionName": "4.3.23",
+  "publishedAt": "2026.12.27 11:57",
+  "sha256": "de71f9e4076ee140bb4d15ab30c1d54f60a49a463110f69981d04d484f1df501",
+  "apkUrl": "https://gcore.jsdelivr.net/gh/1050146/secure-encrypt@main/secure-encrypt-4.3.23-10693.apk",
+  "notes": "更新发布时间：2026.12.27 11:57\n版本号：4.3.23\n更新内容：\n1. 青音液态玻璃 2.0：主要按钮和切换控件用柔和反光玻璃、常驻显示\n2. 设置选择项改用单选球滑动动画，点一下即切换\n3. 深色/浅色切换不再重建页面，改为以点击处为中心的圆形展开动画\n4. 去掉顶部蓝色标题栏，状态栏透明融入背景\n5. 按钮文字加入逐字滚入动画\n6. 修复返回最近操作/历史后滚动位置跳动的问题"
 }
